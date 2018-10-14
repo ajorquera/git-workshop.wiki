@@ -1,3 +1,3 @@
-* [Home](/)
+* [Home](home)
 * [Assignments](assignments)
   * [Reset](assignments%3A-reset)

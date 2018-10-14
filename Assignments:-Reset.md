@@ -2,6 +2,8 @@
 
 You will learn through exercises how to understand and use `git reset`
 
+> With git, you can accomplish this tasks in different ways. Please just use `git reset`.  
+
 ### 1. Ups, my bad
 
 PLEASE HELP!! 🙏🙏🙏🙏🙏🙏
@@ -13,5 +15,3 @@ This is my first week in the company and I want to make a good impression 😬. 
 
 ### 3. Removing mistakes 🙈 
 I was working on one of my colleague branch, and I did something wrong to it. I don't know how to fix it. It's in the branch `assignments/reset/removing-mistakes`. 
-
-**Note:** with git, you can accomplish this tasks in different ways. Please just use `git reset`.  

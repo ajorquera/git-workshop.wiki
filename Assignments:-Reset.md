@@ -1,8 +1,7 @@
 # Reset
-
-You will learn through exercises how to understand and use `git reset`
-
 > With git, you can accomplish this tasks in different ways. Please just use `git reset`.  
+
+There is a repo called [SunCal](https://github.com/mourner/suncalc) where our company wants to contribute, but there are 4 employees that don't know how to use git reset properly. Try to help them.
 
 ### 1. Ups, my bad
 
@@ -11,7 +10,7 @@ PLEASE HELP!! 🙏🙏🙏🙏🙏🙏
 Hello, I'm John the Ripper :neckbeard: . I was doing some work and I forgot to remove some **console.log** in my last commits. Checkout to `assignments/reset/ups-my-bad` and try to fix it before my boss sees the code 😨. Please, keep the same commit message. 
 
 ### 2. Cleaning up 
-This is my first week in the company 🏢 and I want to make a good impression 🤓. I was assigned a ticket to develop a very simple login component, but I'm new with git and I think I made to many commits for this simple task. I would be neat If instead of 23 commits, I had just 2 commits using [standard messages](https://gist.github.com/stephenparish/9941e89d80e2bc58a153). Checkout branch `assignments/reset/cleaning-up`
+This is my first week in the company 🏢 and I want to make a good impression 🤓. I was assigned a ticket to develop moon transit calculations, but I'm new with git and I think I made to many commits for this task. I would be neat if instead of 23 commits, I had just 2 commits using [angular commit guidelines](https://github.com/angular/angular.js/blob/master/DEVELOPERS.md#-git-commit-guidelines). Checkout branch `assignments/reset/cleaning-up`
 
 ### 3. Removing mistakes 🙈 
 I was working on one of my colleague branch, and I did something wrong to it. I don't know how to fix it. It's in the branch `assignments/reset/removing-mistakes`. 

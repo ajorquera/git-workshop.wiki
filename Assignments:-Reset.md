@@ -16,4 +16,4 @@ This is my first week in the company 🏢 and I want to make a good impression. 
 I was working on one of my colleague branch, and I did something wrong to it. I don't know how to fix it. It's in the branch `assignments/reset/removing-mistakes`. 
 
 ### 4. My amend
-I have an issue with my current job. My boss 😈 doesn't let us use `git commit --amend` to fix any mistakes in our commits, secretly I'm thinking of using git alias to implement my own amend. Maybe you can think of some way of implementing it. Use this branch `assignments/reset/my-amend`
+Hey, I'm Grace 👵 . I have an issue with my current job. My boss 😈 doesn't let us use `git commit --amend` to fix any mistakes in our commits, secretly I'm thinking of using git alias to implement my own amend. Maybe you can think of some way of implementing it. I added a `.gitconfig` file into the project. You can set the alias there. Use this branch `assignments/reset/my-amend`

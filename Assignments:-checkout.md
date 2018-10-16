@@ -10,3 +10,5 @@
 ### 1. Time travel
 Doc, Im curious on how the first version of sunCal look like. I was checking the repo, and I couldn't find a way to get it even though is documented on the README. We need to go back in time and create a tag for it. 
 
+### 2. Lost in history
+I added some tests to our repo but I did a rebase that lost my changes and I also did a push force to it 😢. Not sure what can we do. The branch I was working on was `assignments/checkout/lost-in-history`. I even had a super cool  face (▀̿Ĺ̯▀̿) on my commit

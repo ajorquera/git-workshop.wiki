@@ -8,7 +8,8 @@
 **Emmet**: The way I see it, if you're gonna build a time machine into a **tool**, why not do it with some style?
 
 ### 1. Time travel
-Doc, Im curious on how the first version of sunCal look like. I was checking the repo, and I couldn't find a way to get it even though is documented on the README. We need to go back in time and create a tag for it. 
+Doc, Im curious on how the first version of sunCal looks like. I was checking the repo, and I couldn't find a way to get it even though is documented on the README. We need to go back in time and create a tag for it. 
 
 ### 2. Lost in history
-I added some tests to our repo but I did a rebase that lost my changes and I also did a push force to it 😢. Not sure what can we do. The branch I was working on was `assignments/checkout/lost-in-history`. I even had a super cool  face (▀̿Ĺ̯▀̿) on my commit
+Hello, I've been a naughty boy. I deleted my company's database and encrypted the backup data. I wrote a letter in how to retrieve the data in the repo but it got lost. Some foozler did a push force overwriting my changes and after this, *One day men will look back and say I gave birth to the twentieth century*
+The branch I was working on was `assignments/checkout/lost-in-history`. 

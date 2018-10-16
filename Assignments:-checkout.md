@@ -2,6 +2,8 @@
 
 ![back to the future cartoon](https://github.com/ajorquera/git-workshop/blob/master/assets/imgs/btf.jpg)
 
+<sup>* *Screengrab/CollegeHumor*</sup>
+
 > **Marty**: Wait a minute. Wait a minute, Doc. Ah... Are you telling me that you built a time machine... out of **GIT**?  
 **Emmet**: The way I see it, if you're gonna build a time machine into a **tool**, why not do it with some style?
 

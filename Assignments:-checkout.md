@@ -12,4 +12,4 @@ I'm curious about how the first version of [sunCal](https://github.com/ajorquera
 
 ### 2. Lost in history 🕐 
 Hello, I've been a naughty boy. I deleted my company's database and encrypted the backup data (¬‸¬). I wrote a letter in how to retrieve the data in the repo but it got lost. Some foozler did a push force overwriting my changes. The branch I was working on was `assignments/checkout/lost-in-history`. 
-> ***One day men will look back and say I gave birth to the twentieth century***
+> ***One day men will look back and say I gave birth to the twentieth century 🔪🔪🔪***

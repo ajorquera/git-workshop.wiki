@@ -11,6 +11,5 @@
 I'm curious about how the first version of [sunCal](https://github.com/ajorquera/git-workshop/tree/suncal-project) looks like. I was checking the repo, and I couldn't find a way to get to it, even though, is documented on the README. We need to go back in time and create a tag for it. Use `assignments/checkout/time-travel`
 
 ### 2. Lost in history 🕐 
-Hello, I've been a naughty boy. I deleted my company's database and encrypted the backup data (¬‸¬). I wrote a letter in how to retrieve the data in the repo but it got lost. Some foozler did a push force overwriting my changes. Just remember, ***One day men will look back and say I gave birth to the twentieth century***.
-
-The branch I was working on was `assignments/checkout/lost-in-history`. 
+Hello, I've been a naughty boy. I deleted my company's database and encrypted the backup data (¬‸¬). I wrote a letter in how to retrieve the data in the repo but it got lost. Some foozler did a push force overwriting my changes. The branch I was working on was `assignments/checkout/lost-in-history`. 
+> ***One day men will look back and say I gave birth to the twentieth century***

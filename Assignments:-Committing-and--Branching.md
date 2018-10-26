@@ -8,11 +8,11 @@ Hey, welcome to the first task of this super cool course 🏆.We will show you s
 
 3. Merge the feature branch into `assignments/commit-branching/myself` to have the available tests in your project.
 
-4. There is a branch in the repo to help us to check if you did everything right. It's called `assignments/commit-branching/extra-tests`. Merge it to `assignments/commit-branching/myself`. To check that everything is ok and you did an amazing job do the following commands:
+4. There is a branch in the repo to help us to check if you did everything right. It's called `assignments/commit-branching/extra-tests`. Merge it to `assignments/commit-branching/myself`. To check that you did an amazing do, the following commands:
 ```bash
 npm i
 npm test
 ```
-If there is a problem you will see it on the console. 
+>If there is a problem you will see it on the console. 
 
 **_HAPPY CODING_**

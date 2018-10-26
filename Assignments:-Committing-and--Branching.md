@@ -1,4 +1,4 @@
-![commit-branching](https://github.com/ajorquera/git-workshop/raw/master/assets/imgs/refs.png)
+![commit-branching](https://github.com/ajorquera/git-workshop/raw/master/assets/imgs/lets-git-er-done.png)
 
 Hey, welcome to the first task of this super cool course 🏆.We will show you some of the basics of git. First, we want to known a bit about yourself, so how about you tell us using git 😃 
   

@@ -1,5 +1,3 @@
-# Assignments
-
 In this section, you will find all assignments related to this course. Every assignment has tests to verify that the task was completed successfully.
 
 * [commiting and branching](assignments%3A-commit-and-branching)

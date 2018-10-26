@@ -1,5 +1,3 @@
-# Checkout
-
 ![back to the future cartoon](https://github.com/ajorquera/git-workshop/blob/master/assets/imgs/btf.jpg)
 
 <sup>* *Screengrab/CollegeHumor*</sup>

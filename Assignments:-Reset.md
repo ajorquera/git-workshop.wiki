@@ -1,4 +1,3 @@
-# Reset
 > With git, you can accomplish this tasks in different ways. Please just use `git reset`.  
 
 There is a repo called [SunCal](https://github.com/mourner/suncalc) where our company wants to contribute, but there are 4 employees that don't know how to use git reset properly. Try to help them.

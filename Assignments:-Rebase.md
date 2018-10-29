@@ -6,8 +6,40 @@
 
 3. I was working with one of my colleague in branch `assignments/rebase/working-mess` and we seem to have to merge multiple branches into our feature branch. We have something like this: 
 
-![git merge example]((https://github.com/ajorquera/git-workshop/blob/master/assets/imgs/rebas.png)
-
+```
+                  +-+              
+                  +-+              
+                   |               
+                   |               
+                   |               
+                  +-+              
+                  +-+              
+                 /- -\             
+               /-     -\           
+             /-         -\         
+           --+           +--       
+           +-+           +-+       
+            |             |        
+            |             |        
+            |             |        
+           +-+           +-+       
+ FEATURE-A +-+-\         +-+       
+                -\        |        
+                  --\     |        
+                     -\   |        
+                       --+-+       
+                         +-+       
+                          |        
+                          |        
+                          |        
+                         +-+       
+                         +-+       
+                          |        
+                          |        
+                          |        
+                         +-+       
+                         +-+ MASTER
+```
    We need to make a proper feature branch with only a couple of commits. We know we need to use rebase but we cant figure out how to use it. 
 
 ### Me, after today...

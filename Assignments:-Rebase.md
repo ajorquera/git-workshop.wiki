@@ -1,6 +1,6 @@
 > 📜 Awful things happen to wizards who meddle with time. Hermione
 
-1. We use git rebase workflow in our project but I can't find to do it on my branch `assignments/rebase/easy`
+1. I recently found a bug in the sun-cal project, where the dates are not being calculated correctly. I made a test for it that detects the issue. The problem that I have now, is that there are changes in the main branch and our workflow involves using rebase. So, no merges are allowed. My branch is `assignments/rebase/easy`.
 
 2. I need to make a pull request to my boss but he always gets angry when I submit one with more than 2 commits. My branch has 10 commits. He says that soo many commits creates too much noise on the history.
 

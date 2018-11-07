@@ -2,7 +2,7 @@
 
 1. I recently found a bug in the sun-cal project, where the dates are not being calculated correctly. I made a test for it that detects the issue. The problem that I have now, is that there are changes in the main branch and our workflow involves using rebase. So, no merges are allowed. My branch is `assignments/rebase/easy`.
 
-2. I need to make a pull request to my boss but he always gets angry when I submit one with more than 2 commits. My branch has 10 commits. He says that soo many commits creates too much noise on the history. My branch is `assignments/rebase/too-many`
+2. I need to make a pull request about moon transit calculation to my boss but he always gets angry when I submit one with more than 2 commits. My branch has to many. He says that soo many commits creates too much noise on the history. My branch is `assignments/rebase/too-many`
 
 3. I was working with one of my colleague in branch `assignments/rebase/working-mess` and we seem to have to merge multiple branches into our feature branch. We have something like this: 
 

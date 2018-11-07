@@ -1,4 +1,4 @@
-> 📜 Awful things happen to wizards who meddle with time. Hermione
+> 📜 Awful things happen to wizards who meddle with time 📜 - Hermione
 
 1. I recently found a bug in the sun-cal project, where the dates are not being calculated correctly. I made a test for it that detects the issue. The problem that I have now, is that there are changes in the main branch and our workflow involves using rebase. So, no merges are allowed. My branch is `assignments/rebase/easy`.
 
